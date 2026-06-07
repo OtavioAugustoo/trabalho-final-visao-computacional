@@ -3,7 +3,7 @@ $ErrorActionPreference = "Stop"
 $Python = ".\.venv\Scripts\python.exe"
 
 if (-not (Test-Path $Python)) {
-    & "C:\Users\yago.martins.SOOW\AppData\Local\Programs\Python\Python311\python.exe" -m venv .venv
+    python -m venv .venv
     & $Python -m pip install -r requirements.txt
 }
 

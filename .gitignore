@@ -6,6 +6,15 @@ data/raw/dataset/
 data/processed/
 outputs/modelos/*.joblib
 outputs/relatorio_preview/
+outputs/dashboard/
 *.pyc
 __pycache__/
 .ipynb_checkpoints/
+pdf.txt
+MINHA_FALA_INTEGRANTE1.md
+ROTEIRO_VIDEO_FINAL.md
+CHECKLIST_REQUISITOS.md
+PLANO_EXECUCAO.md
+GUIA_IMPLEMENTACAO.md
+PUBLICACAO_GITHUB.md
+ROTEIRO_VIDEO.md
